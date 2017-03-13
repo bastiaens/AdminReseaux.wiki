@@ -11,3 +11,5 @@ Il s’agit bien sûr d’un site dynamique, nécessitant une base de données.
 Enfin, l’ERP, accessible uniquement en interne, est disponible à l’adresse
 intranet.woodytoys.be. Les employés doivent également avoir accès à Internet.
 
+
+
