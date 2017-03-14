@@ -1,8 +1,13 @@
 # Projet Admin Réseaux
 
+
+
 ## Introduction
 
 Dans ce premier rapport de projet en administration système et réseau, nous allons revenir sur le travail que nous avons effectué jusqu'à présent.
+
+        Après avoir présenté l'objet de notre projet, nous allons l'inspecter  sous différents aspects. 
+	Nous allons d'abord lister le cahier des charges, puis nous reformulerons les besoins du client en langage informatique. Ensuite, nous proposerons les solutions techniques éventuelles, en comparant les différentes alternatives envisageables. Nous présenterons la solution que nous avons décidé d'adopter en justifiant notre choix. Nous expliquerons ensuite la procédure de validation du déploiement de la solution que nous avons utilisée. Nous terminerons par faire un rapport de ce qui a été effectivement déployé, en s'adressant au client, et en tentant d'utiliser les termes techniques à bon escient.
 
 ## But du projet
 
@@ -10,46 +15,21 @@ Dans ce premier rapport de projet en administration système et réseau, nous al
 	Pour ce faire, nous allons mettre en place les différents éléments constitutifs de ce réseau sur un VPS mis à notre disposition. 
 	Pour y parvenir, comme précisé dans les consignes de notre projet, nous utiliserons docker, afin d'isoler nos services les uns des autres dans différents containers. 
 
-
-	Après avoir présenté l'objet de notre projet, nous allons l'inspecter  sous différents aspects. 
-	Nous allons d'abord lister le cahier des charges, puis nous reformulerons les besoins du client en langage informatique. Ensuite, nous proposerons les solutions techniques éventuelles, en comparant les différentes alternatives envisageables. Nous présenterons la solution que nous avons décidé d'adopter en justifiant notre choix. Nous expliquerons ensuite la procédure de validation du déploiement de la solution que nous avons utilisée. Nous terminerons par faire un rapport de ce qui a été effectivement déployé, en s'adressant au client, et en tentant d'utiliser les termes techniques à bon escient.
-
-##  Demande du client:
-
-L’entreprise dispose actuellement d’un site Web statique de présentation
-de l’entreprise et de ses produits, à destination des clients potentiels.
-Ce site est disponible à l’adresse 1 www.woodytoys.be. Elle souhaite également
-disposer d’un site d’e-commerce B2B permettant aux revendeurs
-de passer leurs commandes. L’adresse de ce site sera b2b.woodytoys.be.
-Il s’agit bien sûr d’un site dynamique, nécessitant une base de données.
-Enfin, l’ERP, accessible uniquement en interne, est disponible à l’adresse
-intranet.woodytoys.be. Les employés doivent également avoir accès à Internet.
-
-## Notre Proposition:
-
-Le but de notre travail de groupe est d'établir et de mettre en place un réseau d'entreprise simulé sur un VPS mis à notre disposition.
-Pour ce faire, comme précisé dans les consignes de notre projet, nous avons utilisé docker, afin d'isoler nos services les uns des autres dans différents containers.
-
-## Alternatives:
-
-
-
-
-Cahier des charges
+## Cahier des charges
 
 	Dans ce travail, nous allons mettre en place différents services web pour notre client. 	Celui-ci désire disposer d'un site web statique accessible partout sur internet au moyen d'un nom de domaine spécifique. D'un autre site web, toujours accessible depuis l'extérieur au moyen d'un nom de domaine, mais qui sera cette foi dynamique. Ce site web se connectera à une base de données pour récupérer les informations qu'il va afficher.
 	Et enfin, d'un site web qui ne sera accessible que par ses employés, en intranet.
 	Par ailleurs, l'ensemble des employés doivent disposer d'un accès internet.
 
-Traduction des besoins du clients
+## Traduction des besoins du clients
 
 	Si nous résumons les demandes du client, celui-ci désire bénéficier de plusieurs services réseaux différents. 
 	Pour commencer, il voudrait disposer de plusieurs sites web différents. Deux sites statiques, et un site dynamique accessibles grâce à leur nom de  domaine. Le type d'hébergement de ceux-ci n'a pas été précisé. 
 	Ensuite, il fait la demande d'utiliser une base de données pour alimenter son site dynamique. Celle-ci contiendra les données qui seront traitées niveau serveur pour générer la page web dynamique.
 	Après, il désire qu'un de ses sites statiques ne soit accessible qu'en interne, par ses employés au sein du réseau d'entreprise.
-	Enfin, il souhaite que les machines de son réseau disposent d'un accès à internet.
+Enfin, il souhaite que les machines de son réseau disposent d'un accès à internet.
 
-Proposition de solutions techniques
+## Nos proposition et solutions techniques:
 
 	Dans cette partie de rapport, nous allons revenir sur chaque demande du client, et faire correspondre différentes solutions techniques qui pourraient y répondrent.
 
@@ -62,7 +42,7 @@ Proposition de solutions techniques
 	Troisièmement, nous devons disposer d'un site qui ne sera disponible qu'en interne. Pour ce faire, nous n’enregistrerons pas son nom de domaine dans notre serveur DNS, nous devront configurer notre serveur web pour qu'il n'envoie cette page qu'aux machines venant du réseau de l'entreprise.
 
 
-Choix et justification de la solution
+## Choix et justification de la solution
 	
 	Pour répondre aux demandes du client, nous avons choisi parmi différentes alternatives qui s'offraient à nous. Dans cette partie de notre rapport, nous allons présenter et justifier ces choix.
 	
@@ -73,7 +53,7 @@ Choix et justification de la solution
 	Après, nous avons installé Nginx comme serveur web. Nous avons choisi cette alternative, car il s'agit d'un serveur web gratuit dont la popularité ne fait que croître au fil du temps. Nous avons choisi d'installer notre serveur nous même afin d'éliminer les coûts lié à l'hébergement distant, et de pouvoir le configurer comme nous l'entendions.
 	Enfin nous avons installé Mysql server comme SGBD. Nous avons choisi Mysql car c'est un SGBD gratuit et facile d'utilisation. Par ailleurs, c'est le SGBD le plus largement utilisé sur le web  à l'heure actuelle.
 
-Procédure de validation du déploiement
+## Procédure de validation du déploiement
 
 	Pour valider le déploiement que nous avons mis au point, il s'agira premièrement  de vérifier l'accès à nos sites destinés aux clients. Deuxièmement, il faudra vérifier que notre site à destination des employés ne soit accessible qu'au sein de notre réseau d'entreprise.
 
@@ -81,7 +61,7 @@ Procédure de validation du déploiement
 
 	Malheureusement, nous ne sommes pas encore arrivé à trouver le moyen de vérifier si notre site employé n'est accessible qu'au sein de notre réseau entreprise.
 
-Rapport sur ce qui a été déployé
+## Rapport sur ce qui a été déployé
 
 	Dans cette partie finale de projet, nous allons faire un récapitulatif de ce qui a été effectivement déployé.
 
