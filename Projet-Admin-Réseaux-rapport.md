@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Dans ce premier rapport de projet en administration système et réseau, nous allons revenir sur le travail que nous avons effectué jusqu'à présent.
+> Dans ce premier rapport de projet en administration système et réseau, nous allons revenir sur le travail que nous avons effectué jusqu'à présent.
 
         Après avoir présenté l'objet de notre projet, nous allons l'inspecter  sous différents aspects. 
 	Nous allons d'abord lister le cahier des charges, puis nous reformulerons les besoins du client en langage informatique. Ensuite, nous proposerons les solutions techniques éventuelles, en comparant les différentes alternatives envisageables. Nous présenterons la solution que nous avons décidé d'adopter en justifiant notre choix. Nous expliquerons ensuite la procédure de validation du déploiement de la solution que nous avons utilisée. Nous terminerons par faire un rapport de ce qui a été effectivement déployé, en s'adressant au client, et en tentant d'utiliser les termes techniques à bon escient.
