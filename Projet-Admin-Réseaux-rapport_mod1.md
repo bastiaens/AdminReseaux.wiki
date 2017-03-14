@@ -11,13 +11,13 @@
 
 ## But du projet
 
-	>Le but de notre travail de groupe est de simuler la gestion et l'administration réseau d'une petite entreprise. 
+	> Le but de notre travail de groupe est de simuler la gestion et l'administration réseau d'une petite entreprise. 
 	Pour ce faire, nous allons mettre en place les différents éléments constitutifs de ce réseau sur un VPS mis à notre disposition. 
 	Pour y parvenir, comme précisé dans les consignes de notre projet, nous utiliserons docker, afin d'isoler nos services les uns des autres dans différents containers. 
 
 ## Cahier des charges
 
-	>Dans ce travail, nous allons mettre en place différents services web pour notre client. 	Celui-ci désire disposer d'un site web statique accessible partout sur internet au moyen d'un nom de domaine spécifique. D'un autre site web, toujours accessible depuis l'extérieur au moyen d'un nom de domaine, mais qui sera cette foi dynamique. Ce site web se connectera à une base de données pour récupérer les informations qu'il va afficher.
+	> Dans ce travail, nous allons mettre en place différents services web pour notre client. 	Celui-ci désire disposer d'un site web statique accessible partout sur internet au moyen d'un nom de domaine spécifique. D'un autre site web, toujours accessible depuis l'extérieur au moyen d'un nom de domaine, mais qui sera cette foi dynamique. Ce site web se connectera à une base de données pour récupérer les informations qu'il va afficher.
 	Et enfin, d'un site web qui ne sera accessible que par ses employés, en intranet.
 	Par ailleurs, l'ensemble des employés doivent disposer d'un accès internet.
 
