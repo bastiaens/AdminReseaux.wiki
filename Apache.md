@@ -29,11 +29,11 @@ Cette méthode est facile à implémenter et la plus conseillée. Il s'agit simp
 
 Après avoir lié les sites à la même adresse IP dans le DNS, nous allons créer un dossier dans le dossier /apache/sites dans les quel il y a un dossier b2b, html et intranet
 
-Le but étant d'avoir accès à plusieurs sous-domaines, il est nécessaire de créer des virtual-hosts, dans notre cas trois. Ceci est le fichier *.conf accessible dans apache/etc/sites-available. Il permet d'indiquer à Apache comment traiter la demande en fonction du sous-domaine choisi par l'utilisateur.
+Le but étant d'avoir accès à plusieurs sous-domaines, il est nécessaire de créer des virtual-hosts, dans notre cas trois. Ceci est le fichier apache.conf accessible dans apache/etc/sites-available. Il permet d'indiquer à Apache comment traiter la demande en fonction du sous-domaine choisi par l'utilisateur.
 
-On crée donc le fichier .conf dans lequel on va configurer un virtualHost:
+On crée donc le fichier apache.conf dans lequel on va configurer un virtualHost:
 
-### Explication du fichier .conf:
+### Explication du fichier apache.conf:
 
 * VirtualHost *:80 signifie que cette configuration est à considérer via le port public par défaut :80, c'est à dire sans port visible pour l'utilisateur.
 * ServerAdmin reprend l'adresse mail de contact de l'administrateur ayant à charge ce site.
