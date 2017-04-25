@@ -1,7 +1,7 @@
 # Procédure d’installation
 
 ## Module 1 - Mise en place d’une infrastructure Web et DNS
-### Introduction
+### Introduction:
 
 Le projet inclut un serveur apache qui a pour but de proposer trois sites différents. A savoir :
 
@@ -11,7 +11,7 @@ Le projet inclut un serveur apache qui a pour but de proposer trois sites diffé
 
 La création de ces différents sites a pu être possible grâce à l'utilisation d'une image docker.
 
-### Installation
+### Installation:
 Le container Apache est basé sur le dockerfile suivant:
 
 
@@ -21,7 +21,7 @@ La commande docker run de base pourrait se résumer à celle-ci.
 
 Nous précisons -it en paramètre afin de pouvoir rentrer dans le container en invite de commande, donnons un nom au container avec --name=name et déclarons les ports avec -p src:dest.
 
-### Configuration
+### Configuration:
 
 ## Hôtes virtuels basés sur le nom
 
