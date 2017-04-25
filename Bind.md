@@ -14,3 +14,7 @@ Fichier de zone Pour ajouter une zone, et faire de BIND9 un serveur maître :
 
 Editer le fichier named.conf.local :
 
+`zone "wt4.ephec-ti.be" IN {
+    type master;
+    file "/etc/bind/db.wt4.ephec-ti.be";
+};`
