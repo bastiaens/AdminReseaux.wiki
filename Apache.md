@@ -27,7 +27,7 @@ Nous précisons -it en paramètre afin de pouvoir rentrer dans le container en i
 
 Cette méthode est facile à implémenter et la plus conseillée. Il s'agit simplement d'associer plusieurs noms DNS à une seule adresse IP.
 
-Après avoir lié les sites à la même adresse IP dans le DNS, nous allons créer un dossier dans le dossier /var/www qui est par défaut la racine d'apache.
+Après avoir lié les sites à la même adresse IP dans le DNS, nous allons créer un dossier dans le dossier /apache/sites dans les quel il y a un dossier b2b, html et intranet
 
 On change ensuite les permissions de ce dossier
 
