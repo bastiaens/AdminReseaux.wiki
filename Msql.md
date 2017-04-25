@@ -1,12 +1,12 @@
-#Procédure d'installation:
+# Procédure d'installation:
 
-###Introduction:
+### Introduction:
 
 MySQL est un système de gestion de bases de données relationnelles (SGBDR). Il est distribué sous une double licence GPL et propriétaire. Il fait partie des logiciels de gestion de base de données les plus utilisés au monde, autant par le grand public (applications web principalement) que par des professionnels, en concurrence avec Oracle, Informix et Microsoft SQL Server.
 
 Dans le cadre du projet WoodyToys, MySQL est utilisé comme base de donnée du site b2b.
 
-###Installation:
+### Installation:
 
 Le container MySQL est basé sur le dockerfile suivant :
 
@@ -22,14 +22,14 @@ On lance ensuite la commande run afin de lancer le conteneur. Dans les options d
     docker run -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=***** -e MYSQL_DATABASE=***** -e MYSQL_USER=***** -e 
     MYSQL_PASSWORD=***** -v /srv/docker/mysql:/data centurylink/mysql
 
-###Explication des variables d'environement
+### Explication des variables d'environement
 
 * MYSQL_ROOT_PASSWORD : Mot de passe pour l'utilisateur Root, Par défaut si le champ est vide.
 * MYSQL_DATABASE : Crée une base de données automatiquement si le champ est mentionné.
 * MYSQL_USER : Crée un utilisateur qui a accès a la base de donnée spécifié avec MYSQL_DATABASE.
 * MYSQL_PASSWORD : Change le mot de passe pour l'utilisateur spécifié avec MYSQL_USER.
 
-###Configuration
+### Configuration
 
 Par défaut, l'accès à MySQL est restreint à l'adresse IP LocalHost 127.0.0.1. Pour avoir accès à la base de données à distance, il faut modifier le fichier /etc/mysql/my.cnf.
 
