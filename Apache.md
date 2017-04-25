@@ -15,7 +15,7 @@ La création de ces différents sites a pu être possible grâce à l'utilisatio
 Le container Apache est basé sur le dockerfile suivant:
 
 
-Ce dockerfile crée un container apache et inclue également le support de PHP5 et du SSL
+Ce dockerfile crée un container apache et inclue également le support de PHP5, du SSL et php5-mysql
 
 La commande docker run de base pourrait se résumer à celle-ci.
 
