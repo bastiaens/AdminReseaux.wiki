@@ -16,5 +16,5 @@ Editer le fichier named.conf.local :
 
 `zone "wt4.ephec-ti.be" IN {
     type master;
-    file "/etc/bind/db.wt4.ephec-ti.be";
+    file "/etc/bind/db.wt12.ephec-ti.be";
 };`
