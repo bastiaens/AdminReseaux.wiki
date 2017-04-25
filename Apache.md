@@ -44,7 +44,7 @@ On crée donc le fichier apache.conf dans lequel on va configurer un virtualHost
 On peut ensuite placer le site dans son répertoire.
 
 Pour se faire il est nécessaire de créer un dossier racine pour chaque sous-domaine.
-Ensuite de donner les droits à l'utilisateur et d'y créer un fichier index.html.
+Ensuite de donner les droits à l'utilisateur et d'y créer un fichier index.html et index.php.
 
 
 
