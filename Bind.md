@@ -37,3 +37,14 @@ Editer le nouveau fichier pour la zone (/etc/bind/db.wt4.ephec-ti.be), Changer l
 `www.wt12.ephec-ti.be.                IN                A                    IP de VPS`
 `b2b.wt12.ephec-ti.be.                IN                A                    IP de VPS`
 `intranet.wt12.ephec-ti.be.           IN                A                    IP de VPS`
+
+Le numéro de série doit être incrémenté à chaque changement dans le fichier de zone. En cas de multiples changements, une seule incrémentation suffit. Il permet aux serveurs de noms de savoir si il y a une nouvelle version de ce fichier. À chaque modification de votre zone vous devrez mettre à jour ce numéro.
+
+La partie Name servers for the domain liste les serveurs de noms qui s'occupe de cette zone. Dans votre cas vous n'aurez peut-être pas deux serveurs mais un seul, voire plus. En réalité cela dépend uniquement de combien de serveurs DNS secondaires vous disposez. La partie Mail server déclare la liste des serveurs mx (mail exchange). Ce tutoriel ne s'attardera pas sur cette partie. La partie Aliases déclare les alias.
+
+Il est maintenant possible d'ajouter des enregistrements DNS à la suite de la zone .
+
+
+Lorsque la configuration est terminée, on relance le service pour que la nouvelle configuration soit prise en compte
+
+`sudo /etc/init.d/bind9 restart`
