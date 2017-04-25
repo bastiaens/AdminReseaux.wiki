@@ -18,3 +18,6 @@ Editer le fichier named.conf.local :
     type master;
     file "/etc/bind/db.wt12.ephec-ti.be";
 };`
+
+Editer le nouveau fichier pour la zone (/etc/bind/db.wt4.ephec-ti.be), Changer localhost par le FQDN de votre serveur, en laissant le point "." supplémentaire à la fin. Changer 127.0.0.1 par l'adresse IP du serveur de nom et root.localhost par une adresse mel valide, mais avec un point "." à la place de l'arobase "@". Laisser également le point à la fin. Créer un enregistrement de type hôte A pour le serveur de nom ns.wt4.ephec-ti.be :
+
