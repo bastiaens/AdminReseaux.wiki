@@ -21,3 +21,21 @@ On lance ensuite la commande run afin de lancer le conteneur. Dans les options d
 
     docker run -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=***** -e MYSQL_DATABASE=***** -e MYSQL_USER=***** -e 
     MYSQL_PASSWORD=***** -v /srv/docker/mysql:/data centurylink/mysql
+
+###Explication des variables d'environement
+
+* MYSQL_ROOT_PASSWORD : Mot de passe pour l'utilisateur Root, Par défaut si le champ est vide.
+* MYSQL_DATABASE : Crée une base de données automatiquement si le champ est mentionné.
+* MYSQL_USER : Crée un utilisateur qui a accès a la base de donnée spécifié avec MYSQL_DATABASE.
+* MYSQL_PASSWORD : Change le mot de passe pour l'utilisateur spécifié avec MYSQL_USER.
+
+###Configuration
+
+Par défaut, l'accès à MySQL est restreint à l'adresse IP LocalHost 127.0.0.1. Pour avoir accès à la base de données à distance, il faut modifier le fichier /etc/mysql/my.cnf.
+
+On cherchera ensuite l’option « bind-address » où l’on indiquera l’IP du serveur sur le réseau qui accèdera à la base de données.
+
+Lorsque la configuration est terminée, on relance le service pour que la nouvelle configuration soit prise en compte.
+
+`sudo /etc/init.d/mysql restart`
+
