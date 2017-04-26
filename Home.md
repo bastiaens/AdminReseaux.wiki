@@ -1,6 +1,6 @@
 # Bienvenue sur la page d'accueil de notre wiki!
 
-##Ce wiki est consacré à la description de la configuration et de l'installation de notre réseau virtuel d'entreprise
+## Ce wiki est consacré à la description de la configuration et de l'installation de notre réseau virtuel d'entreprise
 
 Voici, ci dessous, le schéma de notre configuration actuelle:
 
