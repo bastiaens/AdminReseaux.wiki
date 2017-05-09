@@ -9,7 +9,7 @@ Premièrement commencer, créez dans un dossier asterisk (par exemple) 5 nouveau
 
     sudo docker build -t asterisk
 
-et enfin lancer le contenaire
+et enfin lancer le contenaire:
 
     sudo docker run -it -d -p 9080:80 -p 5060:5060/tcp -p 5060:5060/udp -p 16384:16384/udp -p 16385:16385/udp -p 
     16386:16386/udp -p 16387:16387/udp -p 16388:16388/udp -p 16389:16389/udp -p 16390:16390/udp -p 16391:16391/udp -p 
@@ -17,7 +17,9 @@ et enfin lancer le contenaire
 
 Le système de voix par IP est maintenant lancé et vous maintenant communiqué par telephone IP avec vos collègues.
 
-### configuration:
+### testez votre installation:
+
+une fois l'image construit et le contenaire lancer, il vous vaudra tester si tout fonctionne bien et savoir comment appeler. Personnellement nous avons opter d'utiliser une application smartphone tel que (Zoiper). Ce logiciel support le protocol SIP (Session Initiation Protocol). Elle permet de rendre la communication multimédia (audio, vidéo et autres communications de données) possibles. Une l'application lancé, vous devez créer un nouveau compte (settings, account, +, manual configuration, SIP account). Donnez le nom que vous souhaitez à ce compte. Selectionnez le protocol SIP. Dans "UserID", indiquez le numero de l'utilisateur (A voir dans la liste qui suivera). Le "Domaine" sera "79.137.38.245". Le mot de passe sera celui associé au compte choisi (A voir dans la liste). Choisissez un Display Name (nom que les autres personnes verront). Enfin, "l'Authorization name" sera le même numéro que le "UserID". Clickez sur "OK". Vous êtes à présent connecté et vous pouvez maintenant appeler vos collègues par leur numéro dans la liste.
 
 
 
