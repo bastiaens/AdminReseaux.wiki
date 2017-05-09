@@ -21,7 +21,21 @@ Le système de voix par IP est maintenant lancé et vous maintenant communiqué 
 
 une fois l'image construit et le contenaire lancer, il vous vaudra tester si tout fonctionne bien et savoir comment appeler. Personnellement nous avons opter d'utiliser une application smartphone tel que (Zoiper). Ce logiciel support le protocol SIP (Session Initiation Protocol). Elle permet de rendre la communication multimédia (audio, vidéo et autres communications de données) possibles. Une l'application lancé, vous devez créer un nouveau compte (settings, account, +, manual configuration, SIP account). Donnez le nom que vous souhaitez à ce compte. Selectionnez le protocol SIP. Dans "UserID", indiquez le numero de l'utilisateur (A voir dans la liste qui suivera). Le "Domaine" sera "151.80.119.125". Le mot de passe sera celui associé au compte choisi (A voir dans la liste). Choisissez un Display Name (nom que les autres personnes verront). Enfin, "l'Authorization name" sera le même numéro que le "UserID". Clickez sur "OK". Vous êtes à présent connecté et vous pouvez maintenant appeler vos collègues par leur numéro dans la liste.
 
+### Liste des numeros associer aux utilisateurs:
 
+1XXX => Les secretaires
+
+2XXX => Les ouvriers
+
+3XXX => Les comptables
+
+4XXX => Les commerciaux
+
+5XXX => Les directeurs
+
+Seul les secretaires peuvent appeler les directeurs
+
+Seul les comptables peuvent appeler le 3999 (le premier comptable disponible)
 
 
 
