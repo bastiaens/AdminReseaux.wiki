@@ -6,4 +6,4 @@ Vous trouverez ci-contre différents lien, renvoyant vers différentes pages. Ce
 
 Voici, ci dessous, le schéma de notre configuration actuelle:
 
-![Schéma de notre réseau](https://github.com/bastiaens/AdminReseaux/blob/master/sch%C3%A9ma%20r%C3%A9seau.png)
+![Schéma de notre réseau](https://github.com/bastiaens/AdminReseaux/blob/master/Untitled%20Diagram.png)
