@@ -3,6 +3,7 @@
 ## Mise en place d’un service Voip 
 ### Introduction:
 
+
 ### Installation:
 
 Premièrement commencer, créez dans un dossier asterisk (par exemple) 5 nouveaux fichiers : "Dockerfile", "extensions.conf", "sip.conf", "users.conf" et "voicemail.conf". Ensuite, reprener le code de chaqu'un des ces fichiers se trouvant sur  et collez le dans les fichiers que vous venez de créer. Le fichier "start.sh" se trouvant sur github ne sert à rien et n'est là qu'en cas de refonte du fichier "Dockerfile". Puis, dans le shell, faites la commande qui permet de construire l'image, ici asterisk
@@ -36,6 +37,14 @@ une fois l'image construit et le contenaire lancer, il vous vaudra tester si tou
 Seul les secretaires peuvent appeler les directeurs
 
 Seul les comptables peuvent appeler le 3999 (le premier comptable disponible)
+
+### Ajout d'une redirection d'appel:
+
+Suite au cahier des charges il nous est demandé de faire une redirection d'appel. Pour cela, il faudra faire une tout petite modification dans le fichier extension.conf.
+
+
+
+
 
 
 
