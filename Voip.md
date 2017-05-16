@@ -7,7 +7,7 @@
 
 Premièrement commencer, créez dans un dossier asterisk (par exemple) 5 nouveaux fichiers : "Dockerfile", "extensions.conf", "sip.conf", "users.conf" et "voicemail.conf". Ensuite, reprener le code de chaqu'un des ces fichiers se trouvant sur  et collez le dans les fichiers que vous venez de créer. Le fichier "start.sh" se trouvant sur github ne sert à rien et n'est là qu'en cas de refonte du fichier "Dockerfile". Puis, dans le shell, faites la commande qui permet de construire l'image, ici asterisk
 
-    sudo docker build -t asterisk
+    sudo docker build -t asterisk .
 
 et enfin lancer le contenaire:
 
