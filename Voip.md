@@ -16,7 +16,7 @@ et enfin lancer le contenaire:
     16386:16386/udp -p 16387:16387/udp -p 16388:16388/udp -p 16389:16389/udp -p 16390:16390/udp -p 16391:16391/udp -p 
     16392:16392/udp -p :16393/udp -p 16394:16394/udp asterisk
 
-Le système de voix par IP est maintenant lancé et vous maintenant communiqué par telephone IP avec vos collègues.
+Le système de voix par IP est maintenant lancé et vous pouvez maintenant communiqué par telephone IP avec vos collègues.
 
 ### testez votre installation:
 
