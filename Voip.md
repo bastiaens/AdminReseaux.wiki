@@ -40,11 +40,14 @@ Seul les comptables peuvent appeler le 3999 (le premier comptable disponible)
 
 ### Ajout d'une redirection d'appel:
 
-Suite au cahier des charges il nous est demandé de faire une redirection d'appel. Pour cela, il faudra faire une tout petite modification dans le fichier extension.conf.
+Suite au cahier des charges il nous est demandé de faire une redirection d'appel pour que la secrétaire puisse redirigé les appels vers la direction. Pour cela, il faudra faire une tout petite modification dans le fichier extension.conf.
 
+Ajoutez la commandes suivantes(voir le code pour avoir un exemple -> extension.conf)
 
+    exten => _5XXX,1,Dial(SIP/1001,20)
 
-
+Dans notre cas le 5000 est la direction donc 5××× qui va être dirigé à 1001 qui est le secrétariat
+(voir Liste des numeros associer aux utilisateurs).
 
 
 
