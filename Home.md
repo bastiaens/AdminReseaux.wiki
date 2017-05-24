@@ -4,6 +4,10 @@
 
 Vous trouverez ci-contre différents lien, renvoyant vers différentes pages. Ces pages sont chacune dédiées à l'explication de l'installation des services de notre réseau.
 
+Nos différents VPS
+
+Faysal Bearmani => 150
+
 Voici, ci dessous, le schéma de notre configuration actuelle:
 
 ![Schéma de notre réseau](https://github.com/bastiaens/AdminReseaux/blob/master/Untitled%20Diagram.png)
