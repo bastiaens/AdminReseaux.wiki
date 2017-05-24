@@ -10,9 +10,14 @@ Nos différents VPS
 * Olivier Bastiaens => 79.137.39.42
 * Josph Pire => 79.137.38.242
 
-Voici, ci dessous, le schéma de notre configuration actuelle:
+Voici, ci dessous, les schéma de notre configuration actuelle:
+
+## Schéma phisyque:
 
 ![Schéma de notre réseau](https://github.com/bastiaens/AdminReseaux/blob/master/Untitled%20Diagram.png)
+
+## Schéma logique:
+
 
 ## Nos Scources internet:
 
