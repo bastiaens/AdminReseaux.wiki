@@ -13,3 +13,5 @@ Nos différents VPS
 Voici, ci dessous, le schéma de notre configuration actuelle:
 
 ![Schéma de notre réseau](https://github.com/bastiaens/AdminReseaux/blob/master/Untitled%20Diagram.png)
+
+
