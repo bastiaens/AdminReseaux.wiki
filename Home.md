@@ -6,9 +6,9 @@ Vous trouverez ci-contre différents lien, renvoyant vers différentes pages. Ce
 
 Nos différents VPS
 
-Faysal Bearmani => 151.80.119.125
-Olivier Bastiaens => 79.137.39.42
-Josph Pire => 79.137.38.242
+* Faysal Bearmani => 151.80.119.125
+* Olivier Bastiaens => 79.137.39.42
+* Josph Pire => 79.137.38.242
 
 Voici, ci dessous, le schéma de notre configuration actuelle:
 
