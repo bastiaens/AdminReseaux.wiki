@@ -28,23 +28,23 @@ Nous avons spécifié la possibilité de partager des fichiers entre différents
 ### Notre compte d'administration est root.
 
 ### Nos utilisateurs sont:
-*commercial1
-*commercial2
-*comptable1
-*comptable2
-*directeur
-*ouvrier1
-*ouvrier2
-*secretaire1
-*secretaire2
+* commercial1
+* commercial2
+* comptable1
+* comptable2
+* directeur
+* ouvrier1
+* ouvrier2
+* secretaire1
+* secretaire2
 
 ### Les groupes créés sont:
-*comemrcial
-*comptable
-*directeur
-*ouvrier
-*admin
-*secretaire
+* comemrcial
+* comptable
+* directeur
+* ouvrier
+* admin
+* secretaire
 
 Nous avons créés des dossiers pour chaque groupes avec notre compte root, que nous avons partagé avec les différents utilisateurs concerné. Ce partage se spécifie en entrant dans les détail de chaque dossiers créés.
 
