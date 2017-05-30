@@ -72,16 +72,24 @@ On a utilise ces commandes pour debuger et voir à l'intérieur et comprends la 
 Dans le fichier extension.conf :
   [remote]
   exten => _6XXX,1,Dial(SIP/g17/${EXTEN})
+
   exten => _7XXX,1,Dial(SIP/g17/${EXTEN})
+
   exten => _8XXX,1,Dial(SIP/g17/${EXTEN})
+
   exten => _9XXX,1,Dial(SIP/g17/${EXTEN})
+
   exten => _10XXX,1,Dial(SIP/g17/${EXTEN})
 
    [g17_incoming]
    include => secretariat
+
    include => labor
+
    include => comptabilite
+
    include => commerce
+
    include => direction
 
 
