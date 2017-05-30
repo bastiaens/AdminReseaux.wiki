@@ -49,7 +49,7 @@ Ajoutez la commandes suivantes(voir le code pour avoir un exemple -> extension.c
 Dans notre cas le 5000 est la direction donc 5××× qui va être dirigé à 1001 qui est le secrétariat
 (voir Liste des numeros associer aux utilisateurs).
 
-### Liste des numeros des autre Entrepris de Groupe 11 :
+### Liste des numeros des autre Entrepris de Groupe 17 :
 
 6XXX  => Les secretaires                                                       
  
@@ -65,8 +65,24 @@ Dans notre cas le 5000 est la direction donc 5××× qui va être dirigé à 100
 Pour entrer dans le contenair en mode et le debuger :
 On a utilise ces commandes pour debuger et voir à l'intérieur et comprends la situation
 
-docker exec -ti Id_du_process bash
-cd /etc/asterisk
-asterisk -cvvvvvvvvvvvvvvvvvvr
+  docker exec -ti Id_du_process bash
+  cd /etc/asterisk
+  asterisk -cvvvvvvvvvvvvvvvvvvr
+
+Dans le fichier extension.conf :
+  [remote]
+  exten => _6XXX,1,Dial(SIP/g17/${EXTEN})
+  exten => _7XXX,1,Dial(SIP/g17/${EXTEN})
+  exten => _8XXX,1,Dial(SIP/g17/${EXTEN})
+  exten => _9XXX,1,Dial(SIP/g17/${EXTEN})
+  exten => _10XXX,1,Dial(SIP/g17/${EXTEN})
+
+   [g17_incoming]
+   include => secretariat
+   include => labor
+   include => comptabilite
+   include => commerce
+   include => direction
+
 
 
