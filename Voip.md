@@ -82,6 +82,7 @@ Dans le fichier extension.conf :
   exten => _10XXX,1,Dial(SIP/g17/${EXTEN})
 
    [g17_incoming]
+
    include => secretariat
 
    include => labor
