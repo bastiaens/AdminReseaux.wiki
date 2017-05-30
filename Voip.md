@@ -49,5 +49,13 @@ Ajoutez la commandes suivantes(voir le code pour avoir un exemple -> extension.c
 Dans notre cas le 5000 est la direction donc 5××× qui va être dirigé à 1001 qui est le secrétariat
 (voir Liste des numeros associer aux utilisateurs).
 
+### Liste des numeros des autre Entrepris de Groupe 11 :
+
+6XXX  => Les secretaires 
+7XXX  => Les ouvriers
+8XXX  => Les comptables
+9XXX  => Les commerciaux
+10XXX => Les directeurs
+
 
 
