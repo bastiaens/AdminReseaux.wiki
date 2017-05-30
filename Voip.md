@@ -62,4 +62,11 @@ Dans notre cas le 5000 est la direction donc 5××× qui va être dirigé à 100
 10XXX => Les directeurs
 
 
+Pour entrer dans le contenair en mode et le debuger :
+On a utilise ces commandes pour debuger et voir à l'intérieur et comprends la situation
+
+docker exec -ti Id_du_process bash
+cd /etc/asterisk
+asterisk -cvvvvvvvvvvvvvvvvvvr
+
 
