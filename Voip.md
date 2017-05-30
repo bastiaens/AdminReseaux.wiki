@@ -51,10 +51,14 @@ Dans notre cas le 5000 est la direction donc 5××× qui va être dirigé à 100
 
 ### Liste des numeros des autre Entrepris de Groupe 11 :
 
-6XXX  => Les secretaires 
-7XXX  => Les ouvriers
-8XXX  => Les comptables
-9XXX  => Les commerciaux
+6XXX  => Les secretaires                                                       
+ 
+7XXX  => Les ouvriers                          
+
+8XXX  => Les comptables                          
+
+9XXX  => Les commerciaux                       
+
 10XXX => Les directeurs
 
 
