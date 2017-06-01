@@ -50,7 +50,7 @@ Nous avons créés des dossiers pour chaque groupes avec notre compte root, que 
 
 Il ne nous reste plus qu'à configurer un lien lecteur réseau pour accéder aux fichiers partagés via l'exporateur de fichier natif.
 Pour ce faire, nous avons:
-/!\A compléter par olivier/!\ 
+suivie un petit tutoriel, voici le lien [tutoriel](https://www.it-connect.fr/connexion-en-webdav-a-owncloud-sous-windows/)
 
 
 
