@@ -12,7 +12,7 @@ Nos différents VPS
 
 Voici, ci dessous, les schémas de notre configuration actuelle:
 
-## Schéma phisyque:
+## Schéma physique:
 
 ![Schéma de notre réseau](https://github.com/bastiaens/AdminReseaux/blob/master/SCHEMAS/Sch%C3%A9ma_physique.png)
 
