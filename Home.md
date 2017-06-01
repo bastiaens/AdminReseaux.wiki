@@ -14,7 +14,7 @@ Voici, ci dessous, les schéma de notre configuration actuelle:
 
 ## Schéma phisyque:
 
-![Schéma de notre réseau](https://github.com/bastiaens/AdminReseaux/blob/master/Sch%C3%A9ma_physique.png)
+![Schéma de notre réseau](https://github.com/bastiaens/AdminReseaux/blob/master/SCHEMAS/Sch%C3%A9ma_physique.png)
 
 ## Schéma logique:
 ![Schéma de notre réseau](https://github.com/bastiaens/AdminReseaux/blob/master/Sch%C3%A9ma_logique.png)
