@@ -16,7 +16,7 @@ sudo docker build -t mail .
 
 et ensuite construire le contenaire grâce à la commande:
 
-udo docker run -it -d -p 25:25 -p 2525:2525 -p 143:143 -p 587:587 -p 993:993 mail
+udo docker run -it -d -p 25:25 -p 143:143 -p 587:587 -p 993:993 mail
 
 Le contenaire mail est maintenant lancé et vous pouvez à présent envoyer et recevoir des mails.
 
