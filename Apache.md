@@ -1,6 +1,6 @@
 # Procédure d’installation
 
-## Module 1 - Mise en place d’une infrastructure Web et DNS
+## Cahier des charges
 
 L’entreprise dispose actuellement d’un site Web statique de présentation
 de l’entreprise et de ses produits, à destination des clients potentiels.
@@ -10,6 +10,9 @@ de passer leurs commandes. L’adresse de ce site sera b2b.woodytoys.be.
 Il s’agit bien sûr d’un site dynamique, nécessitant une base de données.
 Enfin, l’ERP, accessible uniquement en interne, est disponible à l’adresse
 intranet.woodytoys.be. Les employés doivent également avoir accès à Internet.
+
+
+## Module 1 - Mise en place d’une infrastructure Web et DNS
 
 
 ### Introduction:
