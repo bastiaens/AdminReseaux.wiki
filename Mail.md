@@ -2,7 +2,16 @@
 
 ## Cahier des charges
 
- 
+L’entreprise disposant d’un nom de domaine, souhaite proposer une boîte
+mail à l’ensemble de ses employés. Chaque employé doit donc disposer d’une
+adresse mail type nom.prenom@<domaine>. En plus de cela, l’entreprise
+souhaite également créer des adresses mail de service génériques (contact@<domaine>,
+b2b@<domaine> par exemple), qui seront redirigées au besoin vers le ou les
+employés responsables du service en question.
+Les employés doivent pouvoir consulter leur courrier électronique et en
+envoyer à l’aide d’un client mail classique (i.e. pas webmail) depuis
+l’entreprise, mais ils doivent également être en mesure d’utiliser leur mail en
+déplacement ou à domicile. 
 
 ## Introduction:
 
