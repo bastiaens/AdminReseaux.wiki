@@ -15,6 +15,8 @@ déplacement ou à domicile.
 
 ## Introduction:
 
+Sur cette page, nous allons expliquer comment nous avons configuré notre serveur mail.
+
 ## procédure d'installation:
 
 Dans un dossier qui contiendra toutes les fichiers de config mail, puis créez dans ce dossier créez 2 nouveaux fichiers : "Dockerfile" et "start.sh". Creer 2 dossiers : "postfix" et "dovecot". Dans le dossier postfix, creer 3 ficheirs : "aliases", "main.cf" et "master.cf". Dans le dossier dovecot, creer 1 fichier : dovecot.conf. Copier-coller ensuite le contenu de ses fichiers se trouvant sur https://github.com/bastiaens/AdminReseaux/tree/master/MAIL et copier le contenu des fichiers dans les dossier venant d'être créer.
