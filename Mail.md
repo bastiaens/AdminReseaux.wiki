@@ -31,3 +31,7 @@ udo docker run -it -d -p 25:25 -p 143:143 -p 587:587 -p 993:993 mail
 
 Le contenaire mail est maintenant lancé et vous pouvez à présent envoyer et recevoir des mails.
 
+## IL encore des erreurs(mail marche pas)
+
+Après avoir passer quelques semaines a trouver une solution pour faire fonctionner le mail, nous avons décider de faire les autres missions.Malheureusement nous avions plus eu le temps pour trouver et corriger l'implémentation du service mail.
+
